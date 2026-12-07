@@ -1,0 +1,13 @@
+skills/
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# Keep the image folders (don't ignore them) but ignore their contents except .gitkeep
+main/*
+!main/.gitkeep
+work/*
+!work/.gitkeep
+.zcode-site/
